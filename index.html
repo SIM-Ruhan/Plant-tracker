@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Assignment</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+   <header class="w-[80%] mx-auto">
+    <h1 class="text-green-500 text-6xl font-bold">Plant Tracker</h1>
+<div class="grid grid-cols-3 gap-2">
+    <div class="bg-amber-200 p-4 rounded-2xl">
+        <p>Total</p>
+        <p id="total">0</p>
+    </div>
+    <div class="bg-green-200 p-4 rounded-2xl"><p>Thrive</p>
+        <p id="thriveCount">0</p></div>
+    <div class="bg-red-200 p-4 rounded-2xl"><p>Struggling</p>
+        <p id="struglingCount">0</p></div>
+</div>
+   </header>
+
+<hr class="my-5">
+
+<main id="main" class="w-[80%] mx-auto">
+<div class="">
+    <button onclick="toggleStyle('all-filter-btn')" class="bg-black text-white px-5 py-2 rounded-sm" id="all-filter-btn">All</button>
+    <button onclick="toggleStyle('thriving-filter-btn')" class="bg-gray-300 px-5 py-2 rounded-sm" id="thriving-filter-btn">Thriving</button>
+    <button onclick="toggleStyle('struggling-filter-btn')" class="bg-gray-300 px-5 py-2 rounded-sm" id="struggling-filter-btn">Struggling</button>
+</div>
+
+<!-- filtered card -->
+ <section id="filtered-section" class="hidden"></section>
+
+<div id="allCard">
+<section  class="flex justify-between p-4 mt-4 border">
+<!-- card 01 -->
+ <div class="card ">
+    <!-- Main Part -->
+     <div class="">
+        <div class="">
+            <p class="plantName text-4xl font-medium">Plant Name 1</p>
+            <p class="latinName">Latin Name</p>
+        </div>
+
+     </div>
+     <!-- Main Part 02 -->
+      <div class="flex gap-2">
+        <p class="light bg-gray-200 px-4 py-2 rounded-sm">Bright Indicate</p>
+        <p class="water  bg-gray-200 px-4 py-2 rounded-sm">Weekly</p>
+      </div>
+      <!-- part 03 -->
+       <p class="status">Not Applicable</p>
+       <p class="notes">New leaf unfurling by the east window</p>
+
+       <div>
+        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-sm">Thrive</button>
+        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-sm">Struggle</button>
+       </div>
+       
+ </div>
+<div class="btn-delete"><button class="bg-red-200 text-red-600 px-4 py-2 rounded-sm">
+        Delete
+       </button></div>
+</section>
+<section class="py-4 flex justify-between p-4 mt-4 border">
+<!-- card 02 -->
+ <div class="card ">
+    <!-- Main Part -->
+     <div class="">
+        <div class="">
+            <p class="plantName text-4xl font-medium">Plant Name 2</p>
+            <p class="latinName">Latin Name</p>
+        </div>
+
+     </div>
+     <!-- Main Part 02 -->
+      <div class="flex gap-2">
+        <p class="light bg-gray-200 px-4 py-2 rounded-sm">Bright Indicate</p>
+        <p class="water  bg-gray-200 px-4 py-2 rounded-sm">Weekly</p>
+      </div>
+      <!-- part 03 -->
+       <p class="status">Not Applicable</p>
+       <p class="notes">New leaf unfurling by the east window</p>
+
+       <div>
+        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-sm">Thrive</button>
+        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-sm">Struggle</button>
+       </div>
+       
+ </div>
+<div class="btn-delete"><button class="bg-red-200 text-red-600 px-4 py-2 rounded-sm">
+        Delete
+       </button></div>
+</section>
+<section class="py-4 flex justify-between p-4 mt-4 border">
+<!-- card 03 -->
+ <div class="card ">
+    <!-- Main Part -->
+     <div class="">
+        <div class="">
+            <p class="plantName text-4xl font-medium">Plant Name 3</p>
+            <p class="latinName">Latin Name</p>
+        </div>
+
+     </div>
+     <!-- Main Part 02 -->
+      <div class="flex gap-2">
+        <p class="light bg-gray-200 px-4 py-2 rounded-sm">Bright Indicate</p>
+        <p class="water  bg-gray-200 px-4 py-2 rounded-sm">Weekly</p>
+      </div>
+      <!-- part 03 -->
+       <p class="status">Not Applicable</p>
+       <p class="notes">New leaf unfurling by the east window</p>
+
+       <div>
+        <button class="thriving-btn bg-green-200 px-4 py-2 rounded-sm">Thrive</button>
+        <button class="struggling-btn bg-red-200 px-4 py-2 rounded-sm">Struggle</button>
+       </div>
+       
+ </div>
+<div class="btn-delete"><button class="bg-red-200 text-red-600 px-4 py-2 rounded-sm">
+        Delete
+       </button></div>
+</section></div>
+</main>
+
+<script src="./script/script.js"></script>
+</body>
+</html>
